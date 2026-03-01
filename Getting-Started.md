@@ -1,1 +1,0 @@
-https://eliemichel.github.io/LearnWebGPU/getting-started/index.html
